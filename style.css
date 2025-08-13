@@ -1,0 +1,37 @@
+   .contain{
+            width: 100%;
+            height: 55%;
+            background-color: aliceblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+        }
+        .child{
+            /* padding-left: 100px; */
+            /* padding-top: 70px; */
+            max-width: 25%;
+        }
+        .but{
+            background-color: blue;
+            color: white;
+            width: 110px;
+            height: 50px;
+            border-radius: 10px;
+        }
+        .img{
+            max-width: 100%;
+        }
+
+        @media (max-width:1000px) {
+            .contain{
+                flex-direction: column;
+            }
+            .child{
+                max-width: 60%;
+                
+            }
+            .img{
+                max-width: 60%;
+            }
+    }
